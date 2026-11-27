@@ -2,7 +2,11 @@
 
 A modern, responsive React application for managing student records.
 
-### Livelike:
+----------
+
+### Livelike: https://student-management-assignment-p48v.vercel.app/
+
+----------
 
 ## Features
 
